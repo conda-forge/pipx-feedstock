@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.21.7"
+  version: "1.21.8"
 
 package:
   name: pipx
@@ -9,7 +9,7 @@ package:
 
 source:
   - url: https://files.pythonhosted.org/packages/source/p/pipx/pipx-${{ version }}.tar.gz
-    sha256: 861532a1491dc2baafface0cf98f7d71c6411750d9f0715d7f0288445ff265f9
+    sha256: 2ebcd0bf832eaed1fb5655ba1b975486468c6ebc67296b4965e1b2d90c565d20
 
 build:
   number: 0
